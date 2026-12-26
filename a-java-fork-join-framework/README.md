@@ -233,7 +233,7 @@ if (++base < top) ...
 程序                     | 描述
 --------------           | ------------------
 `Fib`（菲波那契数列）    | 如第2节所描述的`Fibonnaci`程序，其中参数值为47阀值为13
-`Integrate`（求积分）    | 使用递归高斯求积对公式 <img src="http://chart.googleapis.com/chart?cht=tx&chf=bg,s,00000000&chl=%282+%5Ccdot+i+-+1%29+%5Ccdot+x+%5E+%7B%282+%5Ccdot+i+-+1%29%7D" style="border:none;" alt="(2 \cdot i - 1) \cdot x ^ {(2 \cdot i - 1)}" /> 求-47到48的积分，**_`i`_** 为1到5之间的偶数
+`Integrate`（求积分）    | 使用递归高斯求积对公式 $(2 \cdot i - 1) \cdot x ^ {(2 \cdot i - 1)}$ 求-47到48的积分，**_`i`_** 为1到5之间的偶数
 `Micro`（求微分）        | 对一种棋盘游戏寻找最好的移动策略，每次计算出后面四次移动
 `Sort`（排序）           | 使用合并/快速排序算法对1亿数字进行排序（基于`Cilk`算法）
 `MM`（矩阵相乘）         | 2048 X 2048的`double`类型的矩阵进行相乘
