@@ -1,0 +1,48 @@
+# lychee link-checker config
+# Run: fd -e md -e rst | xargs lychee
+#
+# Sites listed below are excluded because they block non-browser clients
+# (403/405/999/521) or rate-limit bulk HEAD requests, not because they are
+# dead; they work fine in a normal browser.
+
+# Slower sites need more headroom than the 20s default.
+timeout = 30
+
+# A browser-like User-Agent; the default lychee UA is blocked outright
+# by Cloudflare-style bot protection on many sites (atlassian, wikipedia,
+# youtube, oracle, howtogeek, ...).
+user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+# Use GET instead of HEAD: many sites (wikipedia, oracle javadoc, ...)
+# reject or mishandle HEAD requests.
+method = "get"
+
+exclude = [
+    # --- bot-blocked sites (links work in browsers) ---
+    "^https?://([a-z0-9-]+\\.)*stackoverflow\\.com/",
+    "^https?://([a-z0-9-]+\\.)*stackexchange\\.com/",
+    "^https?://([a-z0-9-]+\\.)*superuser\\.com/",
+    "^https?://([a-z0-9-]+\\.)*serverfault\\.com/",
+    "^https?://([a-z0-9-]+\\.)*askubuntu\\.com/",
+    "^https?://([a-z0-9-]+\\.)*zhihu\\.com/",
+    "^https?://baike\\.baidu\\.com/",
+    "^https?://([a-z0-9-]+\\.)*oschina\\.net/",
+    "^https?://([a-z0-9-]+\\.)*infoq\\.com/",
+    "^https?://([a-z0-9-]+\\.)*linkedin\\.com/",
+    "^https?://([a-z0-9-]+\\.)*quora\\.com/",
+    "^https?://([a-z0-9-]+\\.)*behance\\.net/",
+    "^https?://([a-z0-9-]+\\.)*csdn\\.net/",
+    "^https?://([a-z0-9-]+\\.)?indicthreads\\.com/",
+    "^https?://rest\\.li/",
+    "^https?://([a-z0-9-]+\\.)*pmg\\.csail\\.mit\\.edu/",
+    "^https?://([a-z0-9-]+\\.)*wsj\\.com/",
+    "^https?://devblogs\\.microsoft\\.com/",
+    "^https?://doc\\.qt\\.io/",
+    # --- alive but slow, frequently time out ---
+    "^https?://([a-z0-9-]+\\.)*coolshell\\.cn/",
+    "^https?://([a-z0-9-]+\\.)*tldp\\.org/",
+    # --- archive.org rate-limits bulk HEAD requests; snapshots were
+    #     individually verified when they were added ---
+    "^https?://web\\.archive\\.org/",
+    "^https?://archive\\.org/",
+]
