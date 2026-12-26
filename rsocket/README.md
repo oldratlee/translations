@@ -63,7 +63,7 @@
 
 此外，[`HTTP/2` FAQ](https://http2.github.io/faq/#why-is-http2-multiplexed) 对于为何使用长连接上的多路复用、面向消息的协议有很好的解释：
 
-> `HTTP/1.x`中存在一个所谓[『队头阻塞』（`head-of-line blocking`）](https://www.wikiwand.com/zh-hans/%E9%98%9F%E5%A4%B4%E9%98%BB%E5%A1%9E)的问题，导致一条连接上在同一时间内只能有一个`request`。
+> `HTTP/1.x`中存在一个所谓[『队头阻塞』（`head-of-line blocking`）](https://zh.wikipedia.org/wiki/%E9%98%9F%E5%A4%B4%E9%98%BB%E5%A1%9E)的问题，导致一条连接上在同一时间内只能有一个`request`。
 
 
 > `HTTP/1.1`试图通过流水线（`pipelining`）来解决这个问题，但是这个方案并不能完全的解决（一个大的或者慢的`request`仍然会阻塞后续的`request`)。另外，流水线这个方案部署起来十分困难，因为很多代理和服务器并不能正确的处理。
