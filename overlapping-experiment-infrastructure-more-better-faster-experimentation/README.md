@@ -297,6 +297,6 @@ _Kohavi_ 假设实验与对照实验有相同的大小，比如 $\text{queries}_
 - [6] T. Joachims. Optimizing search engines using clickthrough data. In **_Proceedings of the ACM Conference on Knowledge Discovery and Data Mining (KDD)_**, 2002.
 - [7] R. Kohavi, R. Longbotham, D. Sommerfield, and R. M. Henne. Controlled experiments on the web: Survey and practical guide. **_Data Mining and Knowledge Discovery_**, 18, no. 1:140–181, July 2008.
 - [8] M. Krieger. Wrap up & experimentation: Cs147l lecture, 12 2009. <http://hci.stanford.edu/courses/cs147/lab/slides/08-experimentation.pdf>.
-- [9] Microsoft. Microsoft’s experimentation platform. <http://exp-platform.com/default.aspx>.
+- [9] Microsoft. Microsoft’s experimentation platform. <https://exp-platform.com>.
 - [10] M. Richardson, E. Dominowska, and R. Ragno. Predicting clicks: Estimating the click-through rate for new ads. In **_Proceedings of the 16th International World Wide Web Conference_**, 2007.
 - [11] L. Wasserman. All of Statistics: **_A Concise Course in Statistical Inference_**. Springer Texts, 2004.

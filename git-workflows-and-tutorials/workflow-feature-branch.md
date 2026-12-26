@@ -58,7 +58,7 @@
 一旦`Pull Request`被接受了，发布功能要做的就和集中式工作流就很像了。
 首先，确定本地的`master`分支和上游的`master`分支是同步的。然后合并功能分支到本地`master`分支并`push`已经更新的本地`master`分支到中央仓库。
 
-仓库管理的产品解决方案像[`Bitbucket`](http://bitbucket.org/)或[`Stash`](http://www.atlassian.com/stash)，可以良好地支持`Pull Requests`。可以看看`Stash`的[`Pull Requests`文档](https://confluence.atlassian.com/display/STASH/Using+pull+requests+in+Stash)。
+仓库管理的产品解决方案像[`Bitbucket`](http://bitbucket.org/)或[`Stash`](https://www.atlassian.com/software/bitbucket)，可以良好地支持`Pull Requests`。可以看看`Stash`的[`Pull Requests`文档](https://confluence.atlassian.com/display/STASH/Using+pull+requests+in+Stash)。
 
 🍺 示例
 ---------------------

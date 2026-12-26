@@ -1,6 +1,6 @@
-原文链接： [Protocol · RSocket](http://rsocket.io/docs/Protocol) - https://github.com/rsocket/rsocket  
+原文链接： [Protocol · RSocket](https://rsocket.io/about/protocol) - https://github.com/rsocket/rsocket  
 
-<a href="https://github.com/rsocket/rsocket-website/tree/master/website/static/img"><img src="r-socket-pink.png" width="20%" align="right" /></a>
+<a href="https://rsocket.io/"><img src="r-socket-pink.png" width="20%" align="right" /></a>
 
 ## 🍎 译序
 
@@ -122,7 +122,7 @@
 
 实现在处理协议的过程中**也许**会"关闭"一个`transport`连接。当这种情况发生时，可以认为连接上没有更多的`frame`要发送，剩余的`frame`将会被忽略。
 
-本文中描述的`RSocket`是基于`TCP`、`WebSocket`、`Aeron`、和[`HTTP/2 streams`](https://http2.github.io/http2-spec/#StreamsLayer)作为`transport`协议来设计和测试的。
+本文中描述的`RSocket`是基于`TCP`、`WebSocket`、`Aeron`、和[`HTTP/2 streams`](https://httpwg.org/specs/rfc9113.html)作为`transport`协议来设计和测试的。
 
 ### 组帧（`Framing`）协议的用法
 

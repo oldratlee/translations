@@ -10,7 +10,7 @@
 
 1. 翻译中有不少地方还需要改正和改进（当然是因为本文的主题比较难且作者涉及的计算机领域过多）
     - 约定俗成的技术术语翻译不准确
-    - 翻译不完整，如 _Dave Thomas_ 在[_Programming Elixir_](http://pragprog.com/book/elixir/programming-elixir)书中对`Elixir`推荐。
+    - 翻译不完整，如 _Dave Thomas_ 在[_Programming Elixir_](https://pragprog.com/titles/elixir16/programming-elixir-1-6/)书中对`Elixir`推荐。
 1. 关键技术术语没有附上英文术语，影响理解，也不方便读者进一步搜索查资料
 1. 没有目录 阅读不便  
     提供目录及按文章结构的分页，方便读者化整为零一节一节的阅读，进而更惬意读完整篇文章。

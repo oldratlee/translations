@@ -279,7 +279,7 @@ Paxos》中描述的Fatlease解决了和PaxosLease一样的问题，但它结构
 
 .. [5] F. Hupfeld et al., FaTLease: Scalable Fault-Tolerant Lease Negotiation with Paxos, HPDC08, June 2327, 2008, Boston, Massachusetts, USA.
 
-.. [6] AGPL License. http://www.fsf.org/licensing/licenses/agpl-3.0.html
+.. [6] AGPL License. https://www.gnu.org/licenses/agpl-3.0.html
 
 .. _paxoslease-notes:
 

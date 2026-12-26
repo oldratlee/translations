@@ -45,7 +45,7 @@ PS：为什么要整理和审校翻译 参见 [译跋](translation-postscript.md
 
 差不多一周前我开始看[`Elixir`](http://elixir-lang.org)，关于`Elixir`之前只有些模糊的了解，没打算花时间去细看。
 
-但得知 _Dave Thomas_ 出版了[《_Programming Elixir_》](http://pragprog.com/book/elixir/programming-elixir)这本书的消息后，我的想法彻底变了。_Dave Thomas_ 帮我修订过那本`Erlang`的书并且作为`Ruby`的倡导者做得非常出色，所以 _Dave_ 要是对一样东西产生了兴趣，那说明这样东西的有趣性是毫无疑问的。
+但得知 _Dave Thomas_ 出版了[《_Programming Elixir_》](https://pragprog.com/titles/elixir16/programming-elixir-1-6/)这本书的消息后，我的想法彻底变了。_Dave Thomas_ 帮我修订过那本`Erlang`的书并且作为`Ruby`的倡导者做得非常出色，所以 _Dave_ 要是对一样东西产生了兴趣，那说明这样东西的有趣性是毫无疑问的。
 
 _Dave_ 对`Elixir`很感兴趣，在他的书里这样写道：
 

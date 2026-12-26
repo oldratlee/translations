@@ -1,6 +1,6 @@
-原文链接： [Motivations · RSocket](http://rsocket.io/docs/Motivations) - https://github.com/rsocket/rsocket  
+原文链接： [Motivations · RSocket](https://rsocket.io/about/motivations) - https://github.com/rsocket/rsocket  
 
-<a href="https://github.com/rsocket/rsocket-website/tree/master/website/static/img"><img src="r-socket-pink.png" width="20%" align="right" /></a>
+<a href="https://rsocket.io/"><img src="r-socket-pink.png" width="20%" align="right" /></a>
 
 ## 🍎 译序
 
@@ -184,7 +184,7 @@ Publisher<Payload> output = socketClient.requestChannel(Publisher<Payload> input
 
 `RSocket`容许跨越网络边界在请求方和回应方之间（通常是客户端和服务端）构建`request(n)`的信号。这种从回应方向请求方的流量控制是通过在应用层的`Reactive Streams`语义来达成的，并且由于有界缓冲的接入使得流控与应用消费的速率相适配，而不是完全依靠网络层和传输层的缓冲。
 
-相同的数据类型和做法也被`Java 9`中[`java.util.concurrent.Flow`下的一组类](http://download.java.net/java/jdk9/docs/api/java/util/concurrent/Flow.Subscription.html)所采用。
+相同的数据类型和做法也被`Java 9`中[`java.util.concurrent.Flow`下的一组类](https://docs.oracle.com/javase/9/docs/api/java/util/concurrent/Flow.Subscription.html)所采用。
 
 ### 租约
 
@@ -258,7 +258,7 @@ Publisher<Payload> output = socketClient.requestChannel(Publisher<Payload> input
 
 很不幸的是，并不能。`HTTP/2`在浏览器以及`request/resonse`文档传输等方面可以很好的工作，但是它没有为应用暴露出如同本文描述的那种行为和交互模式。
 
-下文引用了`HTTP/2`[`spec`](https://http2.github.io/http2-spec/)和[FAQ](https://http2.github.io/faq/)以方便理解`HTTP/2`被引入的上下文：
+下文引用了`HTTP/2`[`spec`](https://httpwg.org/specs/rfc9113.html)和[FAQ](https://http2.github.io/faq/)以方便理解`HTTP/2`被引入的上下文：
 
 > 『`HTTP` 现有的语义并未发生改变。』
 

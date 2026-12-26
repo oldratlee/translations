@@ -1,6 +1,6 @@
-原文链接：[API Design Principles](http://qt-project.org/wiki/API-Design-Principles) - [`Qt` Wiki](http://wiki.qt.io/)  
+原文链接：[API Design Principles](https://wiki.qt.io/API_Design_Principles) - [`Qt` Wiki](http://wiki.qt.io/)  
 基于[Gary的影响力](http://blog.csdn.net/gaoyingju)上 _Gary Gao_ 的译文稿：[`C++`的`API`设计指导](http://blog.csdn.net/gaoyingju/article/details/8245108)  
-译文发在[酷壳 - CoolShell](http://coolshell.cn/)：[`API`设计原则](http://coolshell.cn/articles/18024.html)， 2017-07-25
+译文发在[酷壳 - CoolShell](https://coolshell.cn/)：[`API`设计原则](https://coolshell.cn/articles/18024.html)， 2017-07-25
 
 # `API`设计原则 - `Qt`官网的设计实践总结
 
@@ -10,7 +10,7 @@
 
 需要注意的是，这篇`Wiki`有一些内容并不完整，所以，可能会有一些阅读上的问题，我们对此做了一些相关的注释。
 
-感谢[酷壳](http://coolshell.cn/)博主 [陈皓](http://weibo.com/haoel)的全文审校，并对难点和要注意的地方给出贴心的说明和译注。
+感谢[酷壳](https://coolshell.cn/)博主 [陈皓](http://weibo.com/haoel)的全文审校，并对难点和要注意的地方给出贴心的说明和译注。
 
 # `API`设计原则
 
@@ -78,7 +78,7 @@
 
 `API`之于程序员就如同图形界面之于普通用户（`end-user`）。`API`中的『`P`』实际上指的是『程序员』（`Programmer`），而不是『程序』（`Program`），强调的是`API`是给程序员使用的这一事实。
 
-在第13期[`Qt`季刊](http://doc.qt.io/archives/qq/)，_Matthias_ 的[关于`API`设计的文章](https://doc.qt.io/archives/qq/qq13-apis.html)中提出了观点：`API`应该极简（`minimal`）且完备（`complete`）、语义清晰简单（`have clear and simple semantics`）、符合直觉（`be intuitive`）、易于记忆（`be easy to memorize`）和引导`API`使用者写出可读代码（`lead to readable code`）。
+在第13期[`Qt`季刊](https://doc.qt.io/archives/qq/)，_Matthias_ 的[关于`API`设计的文章](https://doc.qt.io/archives/qq/qq13-apis.html)中提出了观点：`API`应该极简（`minimal`）且完备（`complete`）、语义清晰简单（`have clear and simple semantics`）、符合直觉（`be intuitive`）、易于记忆（`be easy to memorize`）和引导`API`使用者写出可读代码（`lead to readable code`）。
 
 ## 1.1 极简
 

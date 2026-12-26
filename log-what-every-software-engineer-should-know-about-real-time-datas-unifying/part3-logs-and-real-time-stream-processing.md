@@ -140,7 +140,7 @@
 
 回顾一下关于表和日志二象性的讨论。它正好提供了把流转换成与这里我们处理中所需的表的工具，同时也是一个解决表的容错的处理机制。
 
-流处理器可以把它的状态保存在本地的『表』或『索引』中 —— [`bdb`](http://www.oracle.com/technetwork/products/berkeleydb)、[`leveldb`](https://code.google.com/p/leveldb)
+流处理器可以把它的状态保存在本地的『表』或『索引』中 —— [`bdb`](http://www.oracle.com/technetwork/products/berkeleydb)、[`leveldb`](https://github.com/google/leveldb)
 甚至是些更不常见的组件，如[`Lucene`](http://lucene.apache.org/) 或[`fastbit`](https://sdm.lbl.gov/fastbit)索引。
 这样一些存储的内容可以从它的输入流生成（可能做过了各种转换后的输入流）。
 通过记录关于本地索引的变更日志，在发生崩溃、重启时也可以恢复它的状态。
@@ -177,7 +177,7 @@
 因此在`Kafka`中，我们支持不同类型的保留方式。
 我们删除过时的记录（如这些记录的主键最近更新过）而不是简单的丢弃旧日志。
 这样做我们仍然保证日志包含了源系统的完整备份，但是现在我们不再重现原系统曾经的所有状态，仅是最近的哪些状态。
-这一功能我们称之为[日志合并](https://cwiki.apache.org/confluence/display/KAFKA/Log+Compaction)。
+这一功能我们称之为[日志合并](https://kafka.apache.org/documentation/#compaction)。
 
 -----------------
 
