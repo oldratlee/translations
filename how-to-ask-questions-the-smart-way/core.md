@@ -389,7 +389,7 @@
 抵制这种诱惑，即在求助消息末尾加上诸如『有人能帮我吗？』或『有没有答案？』之类在语义上毫无意义的东西。
 第一，如果问题描述还不完整，这些附加的东西最多也只能是多余的。第二，因为它们是多余的，黑客们会认为这些东西烦人 —— 就很有可能用逻辑上无误但打发人的回复，诸如『是的，你可以得到帮助』和『不，没有给你的帮助』。
 
-一般来说，避免提『是或否』类型的问题，除非你想得到 [『是或否』类型的回答](http://homepage.ntlworld.com./jonathan.deboynepollard/FGA/questions-with-yes-or-no-answers.html)。
+一般来说，避免提『是或否』类型的问题，除非你想得到 [『是或否』类型的回答](http://web.archive.org/web/20160510103002/http://homepage.ntlworld.com:80/jonathan.deboynepollard/FGA/questions-with-yes-or-no-answers.html)。
 
 不要把问题标记为『紧急』，即使对你而言的确如此
 -------------------

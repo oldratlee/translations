@@ -1,6 +1,6 @@
 原文链接：[A Week with `Elixir`](https://joearms.github.io/published/2013-05-31-a-week-with-elixir.html)，[_Joe Armstrong_](http://joearms.github.io/)，2013-05-31  
 基于开源中国社区的译文稿： [用`Elixir`的一周](https://www.oschina.net/translate/a-week-with-elixir)  
-译文发在[伯乐在线](http://blog.jobbole.com/)：[`Erlang`之父学习`Elixir`语言的一周](http://blog.jobbole.com/106663/)， 2016-10-17
+译文发在[伯乐在线](http://web.archive.org/web/20230924172513/https://jobbole.com/)：[`Erlang`之父学习`Elixir`语言的一周](http://web.archive.org/web/20170326150229/http://blog.jobbole.com:80/106663/)（PS：文章原链接 `http://blog.jobbole.com/106663/` 已失效）， 2016-10-17
 
 # `Erlang`之父学习`Elixir`语言的一周
 

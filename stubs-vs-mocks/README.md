@@ -1,5 +1,5 @@
 翻译自《Programming Groovy － Dynamic Productivity for the jdk Developer》的P243。  
-译文发在：[`Stubs`和`Mocks`的区别](http://oldratlee.com/76/tech/java/stubs-vs-mocks.html)，2010-09-23 / [`Stubs`和`Mocks`的区别](http://blog.csdn.net/oldrat/archive/2010/03/09/5359198.aspx)，2010-03-09。
+译文发在：[`Stubs`和`Mocks`的区别](http://web.archive.org/web/20190204165932/http://oldratlee.com/76/tech/java/stubs-vs-mocks.html)（PS：文章原链接 `http://oldratlee.com/76/tech/java/stubs-vs-mocks.html` 已失效），2010-09-23 / `Stubs`和`Mocks`的区别（CSDN，`http://blog.csdn.net/oldrat/archive/2010/03/09/5359198.aspx` 已失效），2010-03-09。
 
 --------------
 
@@ -41,7 +41,7 @@ PS
 
 顺便推荐一下[《Programming Groovy 2 － Dynamic Productivity for the jdk Developer》](https://book.douban.com/subject/22170571/)这本书。
 
-这是一本`Groovy`进阶的书，入门可以先看一下[《Groovy Recipes －Greasing the Wheels of jdk》](https://book.douban.com/subject/2584518/)或是[《Groovy Programming －An Introduction for jdk Developers》](https://book.douban.com/subject/1969390/)。`Groovy`的学习资料的介绍可以参见：<http://oldratlee.com/87/groovy-study-info.html>。
+这是一本`Groovy`进阶的书，入门可以先看一下[《Groovy Recipes －Greasing the Wheels of jdk》](https://book.douban.com/subject/2584518/)或是[《Groovy Programming －An Introduction for jdk Developers》](https://book.douban.com/subject/1969390/)。`Groovy`的学习资料的介绍可以参见：`http://oldratlee.com/87/groovy-study-info.html`（原文已失效）。
 
 《Programming Groovy 2》中对于`Groovy`的 **_元编程_** 应该是讲解最全面的；更难得的是，对动态语言的编程最佳实践也讲了很多。
 
@@ -49,7 +49,7 @@ PS
 =============
 
 - [Mocks Aren’t Stubs](http://martinfowler.com/articles/mocksArentStubs.html)  
-    [Mock并非Stub（翻译）](http://www.predatorray.me/Mock%E5%B9%B6%E9%9D%9EStub-%E7%BF%BB%E8%AF%91/)
+    [Mock并非Stub（翻译）](http://web.archive.org/web/20241214212708/http://www.predatorray.me/Mock%E5%B9%B6%E9%9D%9EStub-%E7%BF%BB%E8%AF%91/)
 - 测试相关书籍
     - [《测试驱动开发》](https://book.douban.com/subject/1230036/)
     - [《JUnit实战(第2版)》](https://book.douban.com/subject/10561424/)

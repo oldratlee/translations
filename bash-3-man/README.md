@@ -1,4 +1,4 @@
-袁乙钧 \<bbbush@163.com\> 提供了`bash 2` `man`的[中文翻译](http://ahei.info/chinese-bash-man.htm)，感谢袁乙钧的精致和辛勤的翻译工作。
+袁乙钧 \<bbbush@163.com\> 提供了`bash 2` `man`的[中文翻译](http://web.archive.org/web/20190111061742/http://ahei.info:80/chinese-bash-man.htm)（PS：文章原链接 `http://ahei.info/chinese-bash-man.htm` 已失效），感谢袁乙钧的精致和辛勤的翻译工作。
 
 本翻译以上面为基础，所做如下：
 

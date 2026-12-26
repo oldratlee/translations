@@ -53,7 +53,7 @@
 每天运行的『批量』处理作业常常在模拟一种窗口大小是一天的持续计算。
 当然，底层的数据其实总是在变化着的。
 在`LinkedIn`，这样的做法如此之常见（并且在`Hadoop`做到这些的实现机制如此之复杂），
-以至于我们实现了一整套[框架](http://engineering.linkedin.com/datafu/datafus-hourglass-incremental-data-processing-hadoop)来管理增量的`Hadoop`工作流。
+以至于我们实现了一整套[框架](http://web.archive.org/web/20260612115721/https://engineering.linkedin.com/datafu/datafus-hourglass-incremental-data-processing-hadoop)来管理增量的`Hadoop`工作流。
 
 由此看来，对于流处理我很容易得出不同观点：
 它处理的是包含时间概念的底层数据并且不需要静态的数据快照，

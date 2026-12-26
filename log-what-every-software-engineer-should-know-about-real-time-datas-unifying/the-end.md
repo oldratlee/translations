@@ -19,8 +19,8 @@
 
 ### 学术论文、系统、讨论和博客
 
-- 关于[状态机](http://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf)和[主备份](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.20.5896)复制的概述。
-- [`PacificA`](http://research.microsoft.com/apps/pubs/default.aspx?id=66814)是实施微软基于日志的分布式存储系统的通用架构。
+- 关于[状态机](http://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf)和[主备份](http://web.archive.org/web/20260103184126/https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.20.5896)复制的概述。
+- [`PacificA`](http://web.archive.org/web/20090305035534/http://research.microsoft.com:80/apps/pubs/default.aspx?id=66814)是实施微软基于日志的分布式存储系统的通用架构。
 - [`Spanner`](http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/archive/spanner-osdi2012.pdf) ——
     并不是每个人都支持把逻辑时间用于他们的日志，`Google`最新的数据库就尝试使用物理时间，并通过把时间戳直接做为区间来直接建时钟迁移的不确定性。
 - [`Datanomic`](http://www.datomic.com/)：[解构数据库](https://www.youtube.com/watch?v=Cym4TZwTCNU)是 _Rich Hickey_ （`Clojure`的创建者）在它的首个数据库产品中的重要陈述之一。
@@ -34,22 +34,22 @@
         关于作者 _Leslie Lamport_ 发表的这篇论文有个有趣的[历史](https://lamport.azurewebsites.net/pubs/pubs.html)：他在80年代就发明了这个算法，但直到1998年才发表出论文，原因是评审组不喜欢论文中的希腊寓言，而他又不愿修改。
     2. 甚至于论文发布以后，人们还是不怎么理解。_Lamport_ [再次尝试](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)，这次甚至包含了一些『无趣的细节』，关于如何在新型自动化计算机上应用算法的细节。
         但算法仍然没有得到广泛的理解。
-    3. [_Fred Schneider_](http://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf)和[_Butler Lampson_](http://research.microsoft.com/en-us/um/people/blampson/58-consensus/Abstract.html)分别给出了更多细节关于在实时系统中如何应用`Paxos`。
+    3. [_Fred Schneider_](http://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf)和[_Butler Lampson_](http://web.archive.org/web/20160826015144/http://research.microsoft.com/en-us/um/people/blampson/58-Consensus/Abstract.html)分别给出了更多细节关于在实时系统中如何应用`Paxos`。
     4. 一些`Google`的工程师总结了他们在`Chubby`中实现`Paxos`的[经验](http://www.cs.utexas.edu/users/lorenzo/corsi/cs380d/papers/paper2-1.pdf)。
     5. 我发现所有关于`Paxos`的论文理解起来很痛苦，但是值得我们费大力气弄懂。你不必忍受这样的痛苦了，因为日志结构的文件系统的大师[_John Ousterhout_](http://www.stanford.edu/~ouster/cgi-bin/papers/lfs.pdf)的[这个视频](https://www.youtube.com/watch?v=JEpsBg0AO6o) 让这一切变得相当的容易。这些一致性算法用展开的通信图表述的更好，而不是在论文中通过静态的描述来说明。颇为讽刺的是，这个视频录制的初衷是告诉人们`Paxos`很难理解。
     6. [使用`Paxos`来构造规模一致的数据存储](http://arxiv.org/pdf/1103.2408.pdf)。这是一篇很棒的介绍使用日志来构造数据存储的文章，_Jun_ 是文章的共同作者之一，他也是`Kafka`最早期的工程师之一。
 - `Paxos`有很多的竞争者。如下诸项可以更进一步的映射到日志的实施，更适合于实用性的实施。
     1. 由 _Barbara Liskov_ 提出的[视图戳复现](http://pmg.csail.mit.edu/papers/vr-revisited.pdf)是直接进行日志复现建模的较早的算法。
-    2. [`Zab`](http://www.stanford.edu/class/cs347/reading/zab.pdf)是`Zookeeper`所使用的算法。
+    2. [`Zab`](http://web.archive.org/web/20140602093727/http://www.stanford.edu:80/class/cs347/reading/zab.pdf)是`Zookeeper`所使用的算法。
     3. [`RAFT`](https://raft.github.io/raft.pdf)是易于理解的一致性算法之一。由 _John Ousterhout_ 讲授的这个[视频](https://www.youtube.com/watch?v=YbZ3zDzDnrw)非常的棒。
 - 你可以的看到在不同的实时分布式数据库中动作日志角色：
     1. [`PNUTS`](https://www.youtube.com/watch?v=YbZ3zDzDnrw)是探索在大规模的传统的分布式数据库系统中实施以日志为中心设计理念的系统。
     2. [`Hbase`](http://hbase.apache.org/)和`Bigtable`都是在目前的数据库系统中使用日志的样例。
     3. `LinkedIn`自己的分布式数据库[`Espresso`](http://www.slideshare.net/amywtang/espresso-20952131)和`PNUTs`一样，使用日志来复现，但有一个小的差异是它使用自己底层的表做为日志的来源。
 - 如果你正在做一致性算法选型，[这篇论文](http://arxiv.org/abs/1309.5671)会对你所有帮助。
-- [复现：理论与实践](http://www.amazon.com/Replication-Practice-Lecture-Computer-Theoretical/dp/3642112935)，这是收录了分布式系统一致性的大量论文的一本巨著。网上有该书的诸多章节（[1](http://disi.unitn.it/~montreso/ds/papers/replication.pdf)，[4](http://research.microsoft.com/en-us/people/aguilera/stumbling-chapter.pdf)，[5](http://www.distributed-systems.net/papers/2010.verita.pdf)，[6](http://www.cs.cornell.edu/ken/history.pdf)，[7](http://www.pmg.csail.mit.edu/papers/vr-to-bft.pdf)，[8](http://www.cs.cornell.edu/fbs/publications/TrustSurveyTR.pdf)）。
+- [复现：理论与实践](http://www.amazon.com/Replication-Practice-Lecture-Computer-Theoretical/dp/3642112935)，这是收录了分布式系统一致性的大量论文的一本巨著。网上有该书的诸多章节（[1](http://disi.unitn.it/~montreso/ds/papers/replication.pdf)，[4](http://web.archive.org/web/20140921001309/http://research.microsoft.com/en-us/people/aguilera/stumbling-chapter.pdf)，[5](http://web.archive.org/web/20160910194034/http://www.distributed-systems.net:80/papers/2010.verita.pdf)，[6](http://www.cs.cornell.edu/ken/history.pdf)，[7](http://www.pmg.csail.mit.edu/papers/vr-to-bft.pdf)，[8](http://www.cs.cornell.edu/fbs/publications/TrustSurveyTR.pdf)）。
 - 流处理：这个话题要总结的内容过于宽泛，但还是有几件我所关注的要提一下：
-    1. [在数据流系统中建模和相关事件](http://infolab.usc.edu/csci599/Fall2002/paper/DML2_streams-issues.pdf)：它可能是研究这一领域的最佳概述之一。
+    1. [在数据流系统中建模和相关事件](http://web.archive.org/web/20250528075945/http://infolab.usc.edu/csci599/Fall2002/paper/DML2_streams-issues.pdf)：它可能是研究这一领域的最佳概述之一。
     1. [分布处式流处理的高可用性算法](http://cs.brown.edu/research/aurora/hwang.icde05.ha.pdf)。
     1. 随机系统的一些论文：
         - [`TelegraphCQ`](http://db.cs.berkeley.edu/papers/cidr03-tcq.pdf)
@@ -57,7 +57,7 @@
         - [`NiagaraCQ`](http://research.cs.wisc.edu/niagara/papers/NiagaraCQ.pdf)
         - [离散流](http://www.cs.berkeley.edu/~matei/papers/2012/hotcloud_spark_streaming.pdf)：这篇论文讨论了`Spark`的流式系统。
         - [`MillWheel`](http://research.google.com/pubs/pub41378.html) 它是`Google`的流处理系统之一。
-        - [`Naiad`：一个实时数据流系统](http://research.microsoft.com/apps/pubs/?id=201100)
+        - [`Naiad`：一个实时数据流系统](http://web.archive.org/web/20160306140032/http://research.microsoft.com/apps/pubs/?id=201100)
 
 企业级软件存在着同样的问题，只是名称不同，或者规模较小，或者是`XML`格式的。哈哈，开个玩笑。
 

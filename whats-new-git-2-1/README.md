@@ -1,5 +1,5 @@
-原文链接： [What’s new in Git 2.1](http://blogs.atlassian.com/2014/08/whats-new-git-2-1/) - [Tim Pettersen](http://blogs.atlassian.com/author/tpettersen/)，2014-08-25  
-译文发在[博乐在线](http://www.jobbole.com/)： [http://blog.jobbole.com/76550/](http://blog.jobbole.com/76550/)，2014-09-08
+原文链接： [What’s new in Git 2.1](http://web.archive.org/web/20170119135729/http://blogs.atlassian.com/2014/08/whats-new-git-2-1/)（PS：文章原链接 `http://blogs.atlassian.com/2014/08/whats-new-git-2-1/` 已失效） - [Tim Pettersen](http://web.archive.org/web/20160818054252/http://blogs.atlassian.com/author/tpettersen/)，2014-08-25  
+译文发在[博乐在线](http://web.archive.org/web/20230924172513/https://jobbole.com/)： [http://blog.jobbole.com/76550/](http://web.archive.org/web/20190604081845/http://blog.jobbole.com:80/76550/)（PS：文章原链接 `http://blog.jobbole.com/76550/` 已失效），2014-09-08
 
 `Git` `2.1`有哪些新特性？
 ======================
@@ -99,7 +99,7 @@ $ git config --global grep.fullname true
 
 停一会儿！先看看`git replace`能做什么？
 
-简单地说，`git replace`重写`git`仓库中的某个对象并且不保持对应树或是提交的`SHA`不变。如果你是第一次听到`git replace`并且知道`git`的数据模型，会觉得这样的做法听起来很逆天！我就是这么觉得。我有另一篇正在写的博文讨论什么时候和为什么要使用这样的功能。如果现在你想了解更多，看[这篇文章](http://git-scm.com/blog/2010/03/17/replace.html)比看`man`手册好得多，手册中只有很少且有些牵强的用例说明。
+简单地说，`git replace`重写`git`仓库中的某个对象并且不保持对应树或是提交的`SHA`不变。如果你是第一次听到`git replace`并且知道`git`的数据模型，会觉得这样的做法听起来很逆天！我就是这么觉得。我有另一篇正在写的博文讨论什么时候和为什么要使用这样的功能。如果现在你想了解更多，看[这篇文章](http://web.archive.org/web/20160428102623/https://git-scm.com/blog/2010/03/17/replace.html)比看`man`手册好得多，手册中只有很少且有些牵强的用例说明。
 
 > `git replace`会读取`--edit`选项，可以编辑一个已有的对象再做替换。
 
@@ -119,7 +119,7 @@ $ git replace --edit master:jira-components/pom.xml
 
 > `git replace`会读取`--graft`选项，可以编辑父提交。
 
-`--graft`选项是替换一个提交有相同的内容但用不同的父提交的快捷操作。这可以方便地完成一个稍微正常一点的`git replace`的用例，[缩短`git`历史](http://git-scm.com/blog/2010/03/17/replace.html)。要替换`master`分支的最近那次提交的父，可以简单运行命令：
+`--graft`选项是替换一个提交有相同的内容但用不同的父提交的快捷操作。这可以方便地完成一个稍微正常一点的`git replace`的用例，[缩短`git`历史](http://web.archive.org/web/20160428102623/https://git-scm.com/blog/2010/03/17/replace.html)。要替换`master`分支的最近那次提交的父，可以简单运行命令：
 
 ```bash
 $ git replace master --graft [new parent]..
@@ -220,7 +220,7 @@ $ time git add --all
 
 > 通过重组用于跟踪已有提交的数据结构，大大优化了`git blame`。
 
-在分析出谁提交某行（搞坏项目的）代码，`git blame`更快了。我很高兴看到这个改进，就是说`git-guilt`（我写的一个小工具，用于研究[如何`blame`提交的修改](https://blogs.atlassian.com/2014/07/git-guilt-blame-code-review/)）可以有相当的性能提高，因为它重度依赖于`blame`到函数的输出。
+在分析出谁提交某行（搞坏项目的）代码，`git blame`更快了。我很高兴看到这个改进，就是说`git-guilt`（我写的一个小工具，用于研究[如何`blame`提交的修改](http://web.archive.org/web/20160305093549/https://blogs.atlassian.com/2014/07/git-guilt-blame-code-review/)）可以有相当的性能提高，因为它重度依赖于`blame`到函数的输出。
 
 又来一个快糙猛的测试，看一下算出`git`源码仓库从`2.0.0`到`2.1.0`的『罪行证据』（`guilt transfer`）要花多长时间。这个操作`git-guilt`要在`git` `2.0.0`到`2.1.0`修改过的不同大小的文件上调用886次`git blame`命令。
 
@@ -228,7 +228,7 @@ $ time git add --all
 $ git guilt v2.0.0 v2.1.0
 ```
 
-`git` `2.0.3`平均使用72.1秒。而`git` `2.1.0`平均使用66.7秒，提升了7.5%！如果有兴趣，你可以看看[`git-guilt transfer`](http://pastie.org/9492426)的实际代码（Karsten Blees的66 LOC行的实现，以微弱优势胜出Junio C Hamano）。
+`git` `2.0.3`平均使用72.1秒。而`git` `2.1.0`平均使用66.7秒，提升了7.5%！如果有兴趣，你可以看看[`git-guilt transfer`](http://web.archive.org/web/20160304120940/http://pastie.org/9492426)的实际代码（Karsten Blees的66 LOC行的实现，以微弱优势胜出Junio C Hamano）。
 
 上面的性能测试都有些随意，但我们正在进行`Bitbucket`的`git` `2.1.0`升级。线上会监控升级前后的功能，可以确定新版本对这些操作的性能影响，特别是`blame`和`diff`操作。过几周我会发出结果让大家知道。
 

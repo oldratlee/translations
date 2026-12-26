@@ -17,7 +17,7 @@ PaxosLease：实现租约的无盘Paxos算法
 :翻译:
     .. line-block::
 
-        `Jerry Lee oldratlee<at>gmail<dot>com <http://oldratlee.com>`_
+        `Jerry Lee oldratlee<at>gmail<dot>com <http://web.archive.org/web/20250709193545/http://www.oldratlee.com/>`_
 
 | Marton Trencseni, mtrencseni@scalien.com
 | Attila Gazso, agazso@scalien.com
@@ -248,7 +248,7 @@ Paxos类型的算法一个主要的优点是没有静态死锁，在朴素的投
 =====================
 
 在Scalien的分布式复制key-value存储Keyspace中 [*]_\
-:sup:`译注`，PaxosLease用于Master的租约协商。Keyspace作为PaxosLease的参考实现，包含了很多实践上的优化。由于基于开源AGPL许可 [6]_ ，感兴趣的读者可以自由获取Keyspace实现。源代码和二进制文件可以在 http://scalien.com [*]_\
+:sup:`译注`，PaxosLease用于Master的租约协商。Keyspace作为PaxosLease的参考实现，包含了很多实践上的优化。由于基于开源AGPL许可 [6]_ ，感兴趣的读者可以自由获取Keyspace实现。源代码和二进制文件可以在 http://web.archive.org/web/20190615101942/http://scalien.com:80/ [*]_\
 :sup:`译注` 下载。
 
 .. _paxoslease-genealogy:

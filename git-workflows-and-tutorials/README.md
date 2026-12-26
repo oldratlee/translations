@@ -1,5 +1,5 @@
 原文链接：[Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)  
-译文发在[博乐在线](http://www.jobbole.com/)： [http://blog.jobbole.com/76550/](http://blog.jobbole.com/76843/)，2014-09-14  
+译文发在[博乐在线](http://web.archive.org/web/20230924172513/https://jobbole.com/)： [http://blog.jobbole.com/76843/](http://web.archive.org/web/20191214111709/http://blog.jobbole.com/76843/)（PS：文章原链接 `http://blog.jobbole.com/76843/` 已失效），2014-09-14  
 PS：原文的老链接和标题是[Git Workflows and Tutorials](https://www.atlassian.com/git/workflows)，`atlassian`改地址后换了文章标题，译文保留使用原标题。
 
 ## 🍎 译序

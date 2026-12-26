@@ -1,6 +1,6 @@
-原文链接： [The Log: What every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying) - [Jay Kreps](http://www.linkedin.com/in/jaykreps)，2013-12-16   
+原文链接： [The Log: What every software engineer should know about real-time data's unifying abstraction](http://web.archive.org/web/20260612105408/https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)（PS：文章原链接 `https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying` 已失效） - [Jay Kreps](http://www.linkedin.com/in/jaykreps)，2013-12-16   
 基于开源中国社区的译文稿： [日志：每个软件工程师都应该知道的有关实时数据的统一概念](http://www.oschina.net/translate/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)  
-译文发在[伯乐在线](http://blog.jobbole.com/)：[The Log：每个程序员都应该知道有关实时数据的统一抽象](http://blog.jobbole.com/89674/)， 2015-08-21
+译文发在[伯乐在线](http://web.archive.org/web/20230924172513/https://jobbole.com/)：[The Log：每个程序员都应该知道有关实时数据的统一抽象](http://web.archive.org/web/20151024021950/http://blog.jobbole.com:80/89674/)（PS：文章原链接 `http://blog.jobbole.com/89674/` 已失效）， 2015-08-21
 
 ## 🍎 译序
 

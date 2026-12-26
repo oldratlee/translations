@@ -1,5 +1,5 @@
 `Python` Philosophy原文及相关说明： [http://www.c2.com/cgi/wiki?PythonPhilosophy](http://www.c2.com/cgi/wiki?PythonPhilosophy)  
-译文发在：[`Python` Philosophy（`Python`哲学）翻译及简析](http://oldratlee.com/147/tech/python/python-philosophy.html)，2010-09-28
+译文发在：[`Python` Philosophy（`Python`哲学）翻译及简析](http://web.archive.org/web/20190204215221/http://oldratlee.com/147/tech/python/python-philosophy.html)（PS：文章原链接 `http://oldratlee.com/147/tech/python/python-philosophy.html` 已失效），2010-09-28
 
 # `Python` Philosophy（`Python`哲学）翻译及简析
 
@@ -81,7 +81,7 @@ PS： 核心复杂性（`essential`）与偶然复杂性（`accidental`）的说
 否则结果会是：
 
 - 『马上』做 是 『世界上最不能相信』的话 😄 ，想想饭店服务员的话『您要的菜马上就好』，其实你自己知道后面往往就不会去做这个功能了。
-    更多『世界上最不能相信』的话参见[世界上最不能相信的几句话](http://blog.renren.com/share/339618932/7590788371)。
+    更多『世界上最不能相信』的话参见 世界上最不能相信的几句话（人人网，原文已失效：`http://blog.renren.com/share/339618932/7590788371`）。
 - 『马上』做 === 不经过思考的不做，结果系统没有做一个本该这个系统做的功能！然后这个功能在不合适的地方被实现，即系统设计有问题。
 
 # 个人讨论
@@ -104,7 +104,7 @@ PS： 核心复杂性（`essential`）与偶然复杂性（`accidental`）的说
 1. [武汉大学开源技术俱乐部 技术交流 第1期](http://qianjigui.iteye.com/blog/266365)。  
     这里还有其它有关`Python`有意思的东西。
 1. 核心复杂度的说明参见[《代码大全》](http://book.douban.com/subject/1477390/)一书。
-1. [世界上最不能相信的几句话](http://blog.renren.com/share/339618932/7590788371)
+1. 世界上最不能相信的几句话（人人网，原文已失效：`http://blog.renren.com/share/339618932/7590788371`）
 
 # `Python` Philosophy原文
 

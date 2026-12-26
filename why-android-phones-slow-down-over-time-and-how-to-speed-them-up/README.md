@@ -1,5 +1,5 @@
 原文链接： [Chris Hoffman](http://www.howtogeek.com/183004/why-android-phones-slow-down-over-time-and-how-to-speed-them-up/)     
-译文发在[极客范](http://www.geekfan.net/)： [http://www.geekfan.net/7350/](http://www.geekfan.net/7350/)，2014-03-09
+译文发在[极客范](http://web.archive.org/web/20260814005849/http://www.geekfan.net/)： [http://www.geekfan.net/7350/](http://web.archive.org/web/20160612041000/http://www.geekfan.net:80/7350/)（PS：文章原链接 `http://www.geekfan.net/7350/` 已失效），2014-03-09
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -54,7 +54,7 @@
 
 如果不定期检查，缓存文件会占用很大一部分空间，清理缓存文件可以释放出磁盘空间，让文件系统性能更好。打开设置应用，点开存储界面，往下滚动，点击缓存数据，再点确定，可以一次性清理所有应用的缓存文件。
 
-**解决方法：** 卸载不用的应用，删除无用的数据，清理应用缓存[释放存储空间](http://www.howtogeek.com/112356/5-ways-to-free-up-space-on-android/)。也可以重置到出厂设置、只装要用的应用，这样变回一个『新』设备了。
+**解决方法：** 卸载不用的应用，删除无用的数据，清理应用缓存[释放存储空间](http://web.archive.org/web/20221126223657/https://www.howtogeek.com/112356/5-ways-to-free-up-space-on-android/)。也可以重置到出厂设置、只装要用的应用，这样变回一个『新』设备了。
 
 ![android-manage-device-storage](images/android-manage-device-storage.png)
 
@@ -63,7 +63,7 @@
 
 缺乏合适的`TRIM`支持是导致[`Google`原版的`Nexus` 7平板越用越慢](http://www.howtogeek.com/164106/why-is-my-nexus-7-so-slow-8-ways-to-speed-it-up-again/)的主要原因。在安卓`4.3`加上了合适的`TRIM`支持，`Nexus`设备上更新到安卓`4.3`都可以解决这个问题。
 
-如果你的老设备不支持安卓`4.3`，可以`ROOT`设备后安装[`LagFix`](https://play.google.com/store/apps/details?id=com.grilledmonkey.lagfix&amp;hl=en)应用来添加`TRIM`支持。这个应用在后台运行和安卓`4.3`一样的`fstrim`命令。由于固态硬盘运行方式，[固态硬盘会越用越慢](http://www.howtogeek.com/165542/why-solid-state-drives-slow-down-as-you-fill-them-up/)，`TRIM`是必须的。固态硬盘越用越慢是因为闪存单元在再次写入前需要先清除。`TRIM`可以预先清除删除了的文件所在闪存单元中的数据，这样保证安卓写入数据到闪存单元时可以尽快完成。
+如果你的老设备不支持安卓`4.3`，可以`ROOT`设备后安装[`LagFix`](http://web.archive.org/web/20170114014820/https://play.google.com/store/apps/details?id=com.grilledmonkey.lagfix)应用来添加`TRIM`支持。这个应用在后台运行和安卓`4.3`一样的`fstrim`命令。由于固态硬盘运行方式，[固态硬盘会越用越慢](http://www.howtogeek.com/165542/why-solid-state-drives-slow-down-as-you-fill-them-up/)，`TRIM`是必须的。固态硬盘越用越慢是因为闪存单元在再次写入前需要先清除。`TRIM`可以预先清除删除了的文件所在闪存单元中的数据，这样保证安卓写入数据到闪存单元时可以尽快完成。
 
 **解决方法：** 如果你的是老设备，`ROOT`并安装`LagFix`应用。在安卓`4.3`及以后版本这个已经自动做好了。
 

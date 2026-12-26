@@ -64,8 +64,8 @@
 
 ### 专用数据系统（`specialized data systems`）的爆发
 
-第二个趋势来自于专用数据系统的[爆发](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.68.9136)，这些数据系统在最近五年开始流行并且可以免费获得。
-专门用于[`OLAP`](https://github.com/metamx/druid/wiki)、[搜索](http://www.elasticsearch.org/)、[简单](http://www.rethinkdb.com/) [在线](http://www.slideshare.net/amywtang/espresso-20952131) [存储](http://hadoop.apache.org/)、 [批处理](http://hadoop.apache.org/)、[图分析（`graph analysis`）](http://graphlab.org/) [等](http://redis.io/) [等](http://spark.incubator.apache.org/) 的数据系统已经出现。
+第二个趋势来自于专用数据系统的[爆发](http://web.archive.org/web/20260103184124/https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.68.9136)，这些数据系统在最近五年开始流行并且可以免费获得。
+专门用于[`OLAP`](https://github.com/metamx/druid/wiki)、[搜索](http://www.elasticsearch.org/)、[简单](http://www.rethinkdb.com/) [在线](http://www.slideshare.net/amywtang/espresso-20952131) [存储](http://hadoop.apache.org/)、 [批处理](http://hadoop.apache.org/)、[图分析（`graph analysis`）](http://web.archive.org/web/20141202132746/http://graphlab.org:80/) [等](http://redis.io/) [等](http://spark.incubator.apache.org/) 的数据系统已经出现。
 
 更加多样化的数据同时变成更加大量，而且这些数据期望放到更多的系统中，这些需求同时要解决，导致了一个巨大的数据集成问题。
 
@@ -130,14 +130,14 @@
 目前我们主要的数据系统包括：
 
 - [搜索](http://data.linkedin.com/projects/search)
-- [`Social Graph`](http://engineering.linkedin.com/real-time-distributed-graph/using-set-cover-algorithm-optimize-query-latency-large-scale-distributed)
+- [`Social Graph`](http://web.archive.org/web/20260311213420/https://engineering.linkedin.com/real-time-distributed-graph/using-set-cover-algorithm-optimize-query-latency-large-scale-distributed)
 - [`Voldemort`](http://project-voldemort.com/) （键值存储）
 - [`Espresso`](http://data.linkedin.com/projects/espresso) （文档存储）
 - [推荐引擎](http://www.quora.com/LinkedIn-Recommendations/How-does-LinkedIns-recommendation-system-work)
 - `OLAP`查询引擎
 - [`Hadoop`](http://hadoop.apache.org/)
 - [`Terradata`](http://www.teradata.com/)
-- [`Ingraphs`](http://engineering.linkedin.com/52/autometrics-self-service-metrics-collection) （监控图表和指标服务）
+- [`Ingraphs`](http://web.archive.org/web/20260421140108/https://engineering.linkedin.com/52/autometrics-self-service-metrics-collection) （监控图表和指标服务）
 
 每一个都是专用的分布式系统，在各自的专门领域提供高级的功能。
 
@@ -237,7 +237,7 @@
 依我之见，`ETL`包括两件事。
 首先，它是数据抽取和清理的处理 —— 本质上就是释放被锁在组织的各类系统中的数据，去除特定于系统的约束。
 第二，依照数据仓库的查询重构数据，例如使其符合关系数据库类型系统，
-强制使用星型`schema`（`star schema`）、雪花型`schema`（`snowflake schema`），可能会打散数据成高性能的[列](http://parquet.io/) [格式](http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.0.0.2/ds_Hive/orcfile.html)（`column format`），等等。同时做好这两件事是有困难的。
+强制使用星型`schema`（`star schema`）、雪花型`schema`（`snowflake schema`），可能会打散数据成高性能的[列](http://parquet.io/) [格式](http://web.archive.org/web/20150709002810/http://docs.hortonworks.com:80/HDPDocuments/HDP2/HDP-2.0.0.2/ds_Hive/orcfile.html)（`column format`），等等。同时做好这两件事是有困难的。
 这些集成仓库的规整的数据除了要索引到实时存储系统中，也应当可用于实时或是低时延处理中。
 
 在我看来，正是因为这个原因有了额外好处：使得数据仓库`ETL`大大提升了 **_组织级_** 的可伸缩性（`scalable`）。

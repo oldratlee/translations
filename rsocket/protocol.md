@@ -4,7 +4,7 @@
 
 ## 🍎 译序
 
-译文由阿里中间件的 [罗毅（北纬）](https://yq.aliyun.com/articles/593279) 提供，感谢翻译！
+译文由阿里中间件的 罗毅（北纬） 提供，感谢翻译！（PS：译者介绍原文链接 `https://yq.aliyun.com/articles/593279` 已失效）
 
 关于`RSocket`包含三部分
 

@@ -1,9 +1,9 @@
-原文链接：[Subversion UI Shootout](http://onlamp.com/pub/a/onlamp/2005/03/10/svn_uis.html "Subversion UI Shootout")，2005-03-10  
-译文发在：[【译】GUI & CLI Principles](http://oldratlee.com/post/2012-11-04/gui-cli-principles)，2012-11-04
+原文链接：[Subversion UI Shootout](http://web.archive.org/web/20170813092152/http://www.onlamp.com/pub/a/onlamp/2005/03/10/svn_uis.html "Subversion UI Shootout")（PS：文章原链接 `http://onlamp.com/pub/a/onlamp/2005/03/10/svn_uis.html` 已失效），2005-03-10  
+译文发在：[【译】GUI & CLI Principles](http://web.archive.org/web/20190204185221/http://oldratlee.com/post/2012-11-04/gui-cli-principles)（PS：文章原链接 `http://oldratlee.com/post/2012-11-04/gui-cli-principles` 已失效），2012-11-04
 
 ### 🍎 译序
 
-文章[Subversion UI Shootout](http://onlamp.com/pub/a/onlamp/2005/03/10/svn_uis.html "Subversion UI Shootout")比较了多个`GUI` `SVN`工具以及命令行的优劣。
+文章[Subversion UI Shootout](http://web.archive.org/web/20170813092152/http://www.onlamp.com/pub/a/onlamp/2005/03/10/svn_uis.html "Subversion UI Shootout")比较了多个`GUI` `SVN`工具以及命令行的优劣。
 
 虽然说的是`SVN`工具，但文中列出的`GUI`和`CLI`的原则：
 
@@ -15,7 +15,7 @@
 PS：  
 交互思考有相通的之处，下面的几篇说了不错的话题，也可以看看：
 
-- [大众点评移动客户端的“轻”点评模式](http://ifredric.me/post/2012-10-31/dianping_test_2 "大众点评移动客户端的“轻”点评模式")
+- [大众点评移动客户端的“轻”点评模式](http://web.archive.org/web/20121227101443/http://ifredric.me:80/post/2012-10-31/dianping_test_2 "大众点评移动客户端的“轻”点评模式")
 - [Chrome 浏览器的哪些设计符合「Don't make me think」原则 — 知乎](http://www.zhihu.com/question/20564451 "Chrome 浏览器的哪些设计符合「Don't make me think」原则")  
     你可能不知道常用的`Chrome`有哪些贴心的地方哦~
 - [PC 用户的哪些行为让你当时就震惊了？ — 知乎](http://www.zhihu.com/question/20100408 "PC 用户的哪些行为让你当时就震惊了？")  

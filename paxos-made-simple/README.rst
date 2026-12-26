@@ -22,12 +22,12 @@ Paxos Made Simple
 :原译文链接:
     .. line-block::
 
-        http://duanple.blog.163.com/blog/static/709717672011440267333/
+        http://web.archive.org/web/20250622184427/http://duanple.blog.163.com/blog/static/709717672011440267333/
 
 :审校:
     .. line-block::
 
-        `Jerry Lee oldratlee<at>gmail<dot>com <http://oldratlee.com>`_
+        `Jerry Lee oldratlee<at>gmail<dot>com <http://web.archive.org/web/20250709193545/http://www.oldratlee.com/>`_
 
 Leslie Lamport
 

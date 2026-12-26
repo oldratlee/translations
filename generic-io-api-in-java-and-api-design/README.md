@@ -1,5 +1,5 @@
-原文链接：[A generic input/output API in Java](https://web.archive.org/web/20130216100207/http://www.jroller.com/rickard/entry/a_generic_input_output_api) - _Rickard Öberg_ （PS：[文章原链接](http://www.jroller.com/rickard/entry/a_generic_input_output_api)已失效）  
-译文发在：[【译】Java的通用I/O API](http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html)，2012-05-11
+原文链接：[A generic input/output API in Java](https://web.archive.org/web/20130216100207/http://www.jroller.com/rickard/entry/a_generic_input_output_api) - _Rickard Öberg_ （PS：文章原链接 `http://www.jroller.com/rickard/entry/a_generic_input_output_api` 已失效）  
+译文发在：[【译】Java的通用I/O API](http://web.archive.org/web/20190204215201/http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html)（PS：文章原链接 `http://oldratlee.com/474/tech/java/generic-io-api-in-java-and-api-design.html` 已失效），2012-05-11
 
 ## 🍎 译序
 

@@ -33,7 +33,7 @@
 
 是的！`JVM`才不知道这事儿，只有`Java`语言才会知道。
 
-今天，大家都赞同受检异常是个设计失误，一个`Java`语言中的设计失误。正如 *Bruce Eckel* [在布拉格的`GeeCON`会议上演示的总结](http://www.geecon.cz/speakers/?id=2)中说的，
+今天，大家都赞同受检异常是个设计失误，一个`Java`语言中的设计失误。正如 *Bruce Eckel* [在布拉格的`GeeCON`会议上演示的总结](http://web.archive.org/web/20141204115110/http://www.geecon.cz:80/speakers/?id=2)中说的，
 `Java`之后的其它语言都没有再涉及受检异常了，甚至`Java` 8的新式流`API`（`Streams API`）都不再拥抱受检异常
 （[以`lambda`的方式使用`IO`和`JDBC`，这个`API`用起来还是有些痛苦的](http://blog.jooq.org/2014/05/23/java-8-friday-better-exceptions/)。）
 

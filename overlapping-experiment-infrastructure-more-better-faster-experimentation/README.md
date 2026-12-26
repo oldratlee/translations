@@ -1,5 +1,5 @@
 原文链接： [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation](http://research.google.com/pubs/pub36500.html "Overlapping Experiment Infrastructure: More, Better, Faster Experimentation") - _Diane Tang, Ashish Agarwal, Deirdre O’Brien, Mike Meyer_，2010-07 （[本地`PDF`](overlapping-experiment-infrastructure-more-better-faster-experimentation-36500.pdf)），2010年  
-译于 2017-05-02，基于[火光摇曳Flickering](http://www.flickering.cn/)上 _lexqu（屈伟）_ 的译文稿`v1.2.0`： [Google 重叠实验框架：更多，更好，更快地实验](http://www.flickering.cn/uncategorized/2015/01/%E9%87%8D%E5%8F%A0%E5%AE%9E%E9%AA%8C%E5%B9%B3%E5%8F%B0%EF%BC%9A%E6%9B%B4%E5%A4%9A%EF%BC%8C%E6%9B%B4%E5%A5%BD%EF%BC%8C%E6%9B%B4%E5%BF%AB%E5%9C%B0%E5%AE%9E%E9%AA%8C/)
+译于 2017-05-02，基于[火光摇曳Flickering](http://web.archive.org/web/20190527050011/http://www.flickering.cn:80/)上 _lexqu（屈伟）_ 的译文稿`v1.2.0`： [Google 重叠实验框架：更多，更好，更快地实验](http://web.archive.org/web/20190527050011/http://www.flickering.cn:80/uncategorized/2015/01/%E9%87%8D%E5%8F%A0%E5%AE%9E%E9%AA%8C%E5%B9%B3%E5%8F%B0%EF%BC%9A%E6%9B%B4%E5%A4%9A%EF%BC%8C%E6%9B%B4%E5%A5%BD%EF%BC%8C%E6%9B%B4%E5%BF%AB%E5%9C%B0%E5%AE%9E%E9%AA%8C/)（PS：文章原链接 `http://www.flickering.cn/uncategorized/2015/01/重叠实验平台：更多，更好，更快地实验/` 已失效）
 
 ## 🍎 译序
 
@@ -292,11 +292,11 @@ _Kohavi_ 假设实验与对照实验有相同的大小，比如 $\text{queries}_
 - [1] D. Agarwal, A. Broder, D. Chakrabarti, D. Diklic, V. Josifovski, and M. Sayyadian. Estimating rates of rare events at multiple resolutions. In **_Proceedings of the ACM Conference on Knowledge Discovery and Data Mining (KDD)_**, 2007.
 - [2] W. G. Cochran. **_Sampling Techniques_**. Wiley, 1977.
 - [3] D. Cox and N. Reid. The theory of the design of experiments, 2000.
-- [4] T. Crook, B. Frasca, R. Kohavi, and R. Longbotham. Seven pitfalls to avoid when running controlled experiments on the web. Microsoft white paper, March 2008\. <http://exp-platform.com/Documents/ExPpitfalls.pdf>.
+- [4] T. Crook, B. Frasca, R. Kohavi, and R. Longbotham. Seven pitfalls to avoid when running controlled experiments on the web. Microsoft white paper, March 2008\. <http://web.archive.org/web/20080513185656/http://exp-platform.com/Documents/ExPpitfalls.pdf>.
 - [5] Google. Google website optimizer. <http://www.google.com/analytics/siteopt>.
 - [6] T. Joachims. Optimizing search engines using clickthrough data. In **_Proceedings of the ACM Conference on Knowledge Discovery and Data Mining (KDD)_**, 2002.
 - [7] R. Kohavi, R. Longbotham, D. Sommerfield, and R. M. Henne. Controlled experiments on the web: Survey and practical guide. **_Data Mining and Knowledge Discovery_**, 18, no. 1:140–181, July 2008.
-- [8] M. Krieger. Wrap up & experimentation: Cs147l lecture, 12 2009. <http://hci.stanford.edu/courses/cs147/lab/slides/08-experimentation.pdf>.
+- [8] M. Krieger. Wrap up & experimentation: Cs147l lecture, 12 2009. 原文 `http://hci.stanford.edu/courses/cs147/lab/slides/08-experimentation.pdf` 已失效。
 - [9] Microsoft. Microsoft’s experimentation platform. <https://exp-platform.com>.
 - [10] M. Richardson, E. Dominowska, and R. Ragno. Predicting clicks: Estimating the click-through rate for new ads. In **_Proceedings of the 16th International World Wide Web Conference_**, 2007.
 - [11] L. Wasserman. All of Statistics: **_A Concise Course in Statistical Inference_**. Springer Texts, 2004.

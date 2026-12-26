@@ -1,5 +1,5 @@
 原文链接：[How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html) - [_Eric S. Raymond_](https://en.wikipedia.org/wiki/Eric_S._Raymond)  
-基于译文：[提问的智慧](http://doc.zengrong.net/smart-questions/cn.html) - **_王刚_** `<yafrank at 126 dot com>` 2013-10-26  
+基于译文：[提问的智慧](http://web.archive.org/web/20190818054259/http://doc.zengrong.net:80/smart-questions/cn.html) - **_王刚_** `<yafrank at 126 dot com>` 2013-10-26  
 本文对应的维基百科词条：[提问的智慧](https://zh.wikipedia.org/wiki/%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)  
 本译文时间截： 2015-10-04
 
@@ -65,23 +65,23 @@
 ==================
 
 译文：
-[印尼语](http://bulsara.host.sk/index.php?p=2005)
-[白俄罗斯语](http://www.fatcow.com/edu/smart-questions-by)
-[巴西葡萄牙语](http://www.istf.com.br/perguntas/)
+[印尼语](http://web.archive.org/web/20171116164502/http://bulsara.host.sk:80/index.php?p=2005)
+[白俄罗斯语](http://web.archive.org/web/20171013220848/http://fatcow.com:80/edu/smart-questions-by/)
+[巴西葡萄牙语](http://web.archive.org/web/20140221133617/http://www.istf.com.br:80/perguntas/)
 [简体中文](https://github.com/oldratlee/translations/blob/master/how-to-ask-questions-the-smart-way/README.md)
 [荷兰语](http://docs.jaspervries.nl/smart-questions/)
 [法语](http://www.gnurou.org/documents/smart-questions-fr.html)
 [乔治亚语](http://maxo127.narod.ru/Geo/Articles/smart-questions_ge.html)
 [德语](http://www.tty1.net/smart-questions_de.html)
-[希腊语](http://www.dionyziz.com/howto-smart-questions-gr/)
+[希腊语](http://web.archive.org/web/20250812031841/https://dionyziz.com/howto-smart-questions-gr/)
 [希伯来语](http://www.penguin.org.il/essays/smart-questions-he.html)
 [日语](http://www.ranvis.com/articles/smart-questions.ja.html)
 [波兰语](http://rtfm.killfile.pl/)
-[葡萄牙语](http://www.celiojunior.com.br/comofazerperguntas.htm)
-[罗马尼亚语](http://wiki.lug.ro/mediawiki/index.php/Cum_se_pun_%C3%AEntreb%C4%83ri_%C3%AEn_mod_inteligent)
+[葡萄牙语](http://web.archive.org/web/20140622072031/http://www.celiojunior.com.br:80/comofazerperguntas.htm)
+[罗马尼亚语](http://web.archive.org/web/20100129141332/http://wiki.lug.ro:80/mediawiki/index.php/Cum_se_pun_%C3%AEntreb%C4%83ri_%C3%AEn_mod_inteligent)
 [俄语](http://maddog.sitengine.ru/smart-question-ru.html)
 [西班牙语](http://www.sindominio.net/ayuda/preguntas-inteligentes.html)
-[泰语](http://wiki.opentle.org/Smart-questions)
+[泰语](http://web.archive.org/web/20171103194132/http://wiki.opentle.org:80/Smart-questions)
 如果你想复制、镜像、翻译或引用本文，请参阅我的 [复制协议](http://www.catb.org/~esr/copying.html)。
 
 免责声明
