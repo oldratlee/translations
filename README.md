@@ -81,7 +81,7 @@ Chinese translations for classic IT resources.
     关于`Git`工作流主题，也许这是目前最全面最深入的说明。这篇指南以大家在`SVN`中已经广为熟悉使用的集中式工作流作为起点，循序渐进地演进到其它高效的分布式工作流，还介绍了如何配合使用便利的`Pull Request`功能，体系地讲解了各种工作流的应用。行文中实践原则和操作示例并重，对于`Git`的资深玩家可以梳理思考提升，而新接触的同学，也可以跟着step-by-step操练学习并在实际工作中上手使用。
 - **2014-09** [`Git` `2.1`有哪些新特性？](whats-new-git-2-1/README.md)
 - **2014-12** [关于`Java`你可能不知道的10件事](10-things-you-didnt-know-about-java/README.md)  
-    作者是个`Java`老鸟，行文风趣幽默，娓娓道出`Java`的诡异和难点时不忘着给出用心良苦的提点。
+    作者是个`Java`老鸟，行文风趣幽默，娓娓道出`Java`的诡异和难点时不忘给出用心良苦的提点。
 - **2014-03** [如何用`Linux`命令行管理网络：11个你必须知道的命令](how-to-work-with-network-from-linux-terminal/README.md)
 - **2014-03** [为什么`Android`手机会越用越慢，如何提速？](why-android-phones-slow-down-over-time-and-how-to-speed-them-up/README.md)
 - **2013-01** [`PaxosLease`：实现租约的无盘`Paxos`算法](paxoslease/README.rst)  
@@ -185,7 +185,7 @@ Chinese translations for classic IT resources.
 ## `Java`
 
 1. [关于`Java`你可能不知道的10件事](10-things-you-didnt-know-about-java/README.md)  
-    作者是个`Java`老鸟，行文风趣幽默，娓娓道出`Java`的诡异和难点时不忘着给出用心良苦的提点。
+    作者是个`Java`老鸟，行文风趣幽默，娓娓道出`Java`的诡异和难点时不忘给出用心良苦的提点。
 
 ## 软件测试
 
