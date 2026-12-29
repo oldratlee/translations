@@ -1,4 +1,4 @@
-翻译自《Programming Groovy － Dynamic Productivity for the jdk Developer》的P243。  
+翻译自《Programming Groovy － Dynamic Productivity for the Java Developer》的P243。
 译文发在：[`Stubs`和`Mocks`的区别](http://web.archive.org/web/20190204165932/http://oldratlee.com/76/tech/java/stubs-vs-mocks.html)（PS：文章原链接 `http://oldratlee.com/76/tech/java/stubs-vs-mocks.html` 已失效），2010-09-23 / `Stubs`和`Mocks`的区别（CSDN，`http://blog.csdn.net/oldrat/archive/2010/03/09/5359198.aspx` 已失效），2010-03-09。
 
 --------------
@@ -8,17 +8,17 @@
 `Stubs`和`Mocks`的区别
 ======================
 
-在文章[『`Mocks`不是`Stubs`』](http://martinfowler.com/articles/mocksArentStubs.html)，马丁·福勒讨论了`stubs`和`mocks`之间的区别。
+在文章[『`Mocks`不是`Stubs`』](http://martinfowler.com/articles/mocksArentStubs.html)中，马丁·福勒讨论了`stubs`和`mocks`之间的区别。
 
 `stub`代表的是一个真实的对象。在测试代码中被调用时，它简单地按照之前对它训练的设定来应答调用者。对`stub`应答的设定是为了通过测试。
 
 `mock`对象要比`stub`做的事情多得多：
 
 - 帮你确定你的代码和它的依赖（称为合作者`collaborator`）有你期望的交互。
-- 跟踪你的在`mock`对象代表的合作者执行调用的序列和次数。
+- 跟踪你的代码对`mock`对象所代表的合作者执行调用的序列和次数。
 - 保证方法调用传递了合适的参数。
 
-`stubs`只检查的是状态（`state`），而`mocks`检查了行为（`behavior`）。在测试中使用`mock`，不仅检查你测试和其依赖之间和状态，而且还有行为。
+`stubs`只检查的是状态（`state`），而`mocks`检查了行为（`behavior`）。在测试中使用`mock`时，它不仅检查状态，还检查你的代码与其依赖之间交互的行为。
 
 > 原文如下：
 >
@@ -39,9 +39,9 @@
 PS
 =============
 
-顺便推荐一下[《Programming Groovy 2 － Dynamic Productivity for the jdk Developer》](https://book.douban.com/subject/22170571/)这本书。
+顺便推荐一下[《Programming Groovy 2 － Dynamic Productivity for the Java Developer》](https://book.douban.com/subject/22170571/)这本书。
 
-这是一本`Groovy`进阶的书，入门可以先看一下[《Groovy Recipes －Greasing the Wheels of jdk》](https://book.douban.com/subject/2584518/)或是[《Groovy Programming －An Introduction for jdk Developers》](https://book.douban.com/subject/1969390/)。`Groovy`的学习资料的介绍可以参见：`http://oldratlee.com/87/groovy-study-info.html`（原文已失效）。
+这是一本`Groovy`进阶的书，入门可以先看一下[《Groovy Recipes －Greasing the Wheels of Java》](https://book.douban.com/subject/2584518/)或是[《Groovy Programming －An Introduction for Java Developers》](https://book.douban.com/subject/1969390/)。`Groovy`的学习资料的介绍可以参见：`http://oldratlee.com/87/groovy-study-info.html`（原文已失效）。
 
 《Programming Groovy 2》中对于`Groovy`的 **_元编程_** 应该是讲解最全面的；更难得的是，对动态语言的编程最佳实践也讲了很多。
 
