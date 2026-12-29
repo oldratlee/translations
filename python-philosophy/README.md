@@ -48,8 +48,8 @@
 在计算机领域中，complex 可以对应 **单个模块**的复杂，而 complicated 则可以对应 **多个模块**互相关联的复杂。  
 用计算机的术语来说，complicated 是不同模块之间紧『耦合』，体现了理解不深、设计不好。
 
-软件的核心复杂度是不可避免的，但要这些集中一起，给用户一个干净高级的接口。  
-也就是说：如果 **complex**（核心复杂性）不可避免可以接受，但 **complicated**（偶然复杂性） 一定要想办法去除。
+软件的核心复杂度是不可避免的，但要把这些集中一起，给用户一个干净高级的接口。  
+也就是说：如果 **complex**（核心复杂性）不可避免，可以接受，但 **complicated**（偶然复杂性）一定要想办法去除。
 
 随着系统的理解深入，模块职责的划分以及之间的交互会更简单明了。  
 PS： 核心复杂性（`essential`）与偶然复杂性（`accidental`）的说明讨论可以参见[《代码大全》](http://book.douban.com/subject/1477390/)与[《领域驱动设计》](https://book.douban.com/subject/26819666/)。
@@ -72,11 +72,11 @@ PS： 核心复杂性（`essential`）与偶然复杂性（`accidental`）的说
 
 **_[5]_** 这里的荷兰人指`Python`之父[_Guido_](https://zh.wikipedia.org/wiki/%E5%90%89%E5%A4%9A%C2%B7%E8%8C%83%E7%BD%97%E8%8B%8F%E5%A7%86)，参见说明：[武汉大学开源技术俱乐部 技术交流 第1期](http://qianjigui.iteye.com/blog/266365)。
 
-在这里作者[_TimPeters_](http://www.c2.com/cgi/wiki?TimPeters)既含蓄地表达了对`Python`之父[_Guido_](https://zh.wikipedia.org/wiki/%E5%90%89%E5%A4%9A%C2%B7%E8%8C%83%E7%BD%97%E8%8B%8F%E5%A7%86)的敬意，又体现了自己作为`Python`开发的傲娇，不是吗？ 😁
+在这里作者[_TimPeters_](http://www.c2.com/cgi/wiki?TimPeters)既含蓄地表达了对`Python`之父[_Guido_](https://zh.wikipedia.org/wiki/%E5%90%89%E5%A4%9A%C2%B7%E8%8C%83%E7%BD%97%E8%8B%8F%E5%A7%86)的敬意，又体现了自己作为`Python`开发者的傲娇，不是吗？ 😁
 
 **_[6] [7]_** 关于『Now/现在』、『never/决不』、『right now/马上』，个人理解，这个条目要说的是：
 
-决定是否做实现一个功能，要想清楚，要么做要么不做，都能给出 **_明确的_** 理由；但不要模模糊糊的说『后面马上』做，回避对系统的分析思考。
+决定是否实现一个功能，要想清楚，要么做要么不做，都能给出 **_明确的_** 理由；但不要模模糊糊的说『后面马上』做，回避对系统的分析思考。
 
 否则结果会是：
 
@@ -94,7 +94,7 @@ PS： 核心复杂性（`essential`）与偶然复杂性（`accidental`）的说
 
 看了 N 遍，每遍都会深思。
 
-`Python`说得内容对生活个人觉得一样有指导性，果然是哲学。
+`Python`说的内容对生活个人觉得一样有指导性，果然是哲学。
 
 # 参考/阅读资料
 
